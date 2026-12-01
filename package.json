@@ -1,0 +1,35 @@
+{
+  "name": "patent-trace-mern",
+  "version": "2.0.0",
+  "description": "Patent Trace — Full MERN Stack (MongoDB, Express, React, Node.js) Multi-Process Patent Intelligence Platform",
+  "main": "server/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "node server/server.js",
+    "client": "npm --prefix frontend run dev",
+    "dev": "concurrently -k -p \"[{name}]\" -n \"SERVER,CLIENT\" -c \"magenta,cyan\" \"npm run server\" \"npm run client\"",
+    "build": "npm --prefix frontend run build",
+    "test": "python -m unittest discover -s tests -p \"test_*.py\" -v"
+  },
+  "keywords": [
+    "mern",
+    "mongodb",
+    "express",
+    "react",
+    "nodejs",
+    "patent-search",
+    "inverted-index",
+    "boolean-search",
+    "tfidf"
+  ],
+  "author": "Vikas Kadeshgol",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^10.0.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^7.9.1"
+  }
+}

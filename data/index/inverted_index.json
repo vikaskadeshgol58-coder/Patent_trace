@@ -1,0 +1,1628 @@
+{
+  "solid-state": [
+    "PAT001",
+    "PAT006"
+  ],
+  "lithium-ion": [
+    "PAT001"
+  ],
+  "battery": [
+    "PAT001"
+  ],
+  "with": [
+    "PAT001",
+    "PAT002",
+    "PAT003",
+    "PAT004",
+    "PAT005",
+    "PAT006",
+    "PAT007",
+    "PAT008",
+    "PAT010",
+    "PAT012",
+    "PAT015"
+  ],
+  "silicon-graphite": [
+    "PAT001"
+  ],
+  "composite": [
+    "PAT001",
+    "PAT014"
+  ],
+  "anode": [
+    "PAT001"
+  ],
+  "a": [
+    "PAT001",
+    "PAT002",
+    "PAT003",
+    "PAT004",
+    "PAT005",
+    "PAT006",
+    "PAT007",
+    "PAT008",
+    "PAT009",
+    "PAT010",
+    "PAT011",
+    "PAT012",
+    "PAT013",
+    "PAT014",
+    "PAT015"
+  ],
+  "high": [
+    "PAT001",
+    "PAT005"
+  ],
+  "energy": [
+    "PAT001",
+    "PAT002",
+    "PAT004",
+    "PAT007",
+    "PAT014"
+  ],
+  "density": [
+    "PAT001"
+  ],
+  "lithium": [
+    "PAT001"
+  ],
+  "comprising": [
+    "PAT001",
+    "PAT004",
+    "PAT005"
+  ],
+  "sulfide-based": [
+    "PAT001"
+  ],
+  "solid": [
+    "PAT001"
+  ],
+  "electrolyte": [
+    "PAT001"
+  ],
+  "and": [
+    "PAT001",
+    "PAT002",
+    "PAT003",
+    "PAT004",
+    "PAT005",
+    "PAT006",
+    "PAT007",
+    "PAT008",
+    "PAT009",
+    "PAT010",
+    "PAT011",
+    "PAT012",
+    "PAT013",
+    "PAT014",
+    "PAT015"
+  ],
+  "nanostructured": [
+    "PAT001"
+  ],
+  "the": [
+    "PAT001",
+    "PAT002",
+    "PAT004",
+    "PAT006",
+    "PAT009",
+    "PAT011",
+    "PAT012",
+    "PAT013",
+    "PAT014"
+  ],
+  "present": [
+    "PAT001"
+  ],
+  "invention": [
+    "PAT001",
+    "PAT004"
+  ],
+  "relates": [
+    "PAT001"
+  ],
+  "to": [
+    "PAT001",
+    "PAT003",
+    "PAT004",
+    "PAT006",
+    "PAT011",
+    "PAT012",
+    "PAT013",
+    "PAT014",
+    "PAT015"
+  ],
+  "electrochemical": [
+    "PAT001"
+  ],
+  "storage": [
+    "PAT001"
+  ],
+  "systems": [
+    "PAT001"
+  ],
+  "specifically": [
+    "PAT001"
+  ],
+  "it": [
+    "PAT001"
+  ],
+  "provides": [
+    "PAT001",
+    "PAT009"
+  ],
+  "an": [
+    "PAT001",
+    "PAT002",
+    "PAT003",
+    "PAT004",
+    "PAT005",
+    "PAT007",
+    "PAT010",
+    "PAT013"
+  ],
+  "all-solid-state": [
+    "PAT001"
+  ],
+  "secondary": [
+    "PAT001"
+  ],
+  "enhanced": [
+    "PAT001",
+    "PAT002"
+  ],
+  "cyclic": [
+    "PAT001"
+  ],
+  "stability": [
+    "PAT001"
+  ],
+  "under": [
+    "PAT001",
+    "PAT011"
+  ],
+  "c-rates": [
+    "PAT001"
+  ],
+  "elevated": [
+    "PAT001"
+  ],
+  "thermal": [
+    "PAT001",
+    "PAT008",
+    "PAT010",
+    "PAT015"
+  ],
+  "thresholds": [
+    "PAT001"
+  ],
+  "bifacial": [
+    "PAT002"
+  ],
+  "photovoltaic": [
+    "PAT002"
+  ],
+  "solar": [
+    "PAT002",
+    "PAT007"
+  ],
+  "cell": [
+    "PAT002",
+    "PAT009"
+  ],
+  "passivated": [
+    "PAT002"
+  ],
+  "emitter": [
+    "PAT002"
+  ],
+  "rear": [
+    "PAT002"
+  ],
+  "contact": [
+    "PAT002"
+  ],
+  "silicon": [
+    "PAT002"
+  ],
+  "structure": [
+    "PAT002"
+  ],
+  "having": [
+    "PAT002"
+  ],
+  "ultra-thin": [
+    "PAT002"
+  ],
+  "aluminum": [
+    "PAT002"
+  ],
+  "oxide": [
+    "PAT002"
+  ],
+  "passivation": [
+    "PAT002"
+  ],
+  "layer": [
+    "PAT002",
+    "PAT005"
+  ],
+  "textured": [
+    "PAT002"
+  ],
+  "front-side": [
+    "PAT002"
+  ],
+  "anti-reflective": [
+    "PAT002"
+  ],
+  "coating": [
+    "PAT002"
+  ],
+  "for": [
+    "PAT002",
+    "PAT003",
+    "PAT004",
+    "PAT006",
+    "PAT007",
+    "PAT008",
+    "PAT009",
+    "PAT011",
+    "PAT012",
+    "PAT014"
+  ],
+  "photon": [
+    "PAT002"
+  ],
+  "absorption": [
+    "PAT002"
+  ],
+  "disclosed": [
+    "PAT002",
+    "PAT007",
+    "PAT010",
+    "PAT015"
+  ],
+  "herein": [
+    "PAT002"
+  ],
+  "are": [
+    "PAT002"
+  ],
+  "devices": [
+    "PAT002"
+  ],
+  "capable": [
+    "PAT002",
+    "PAT010"
+  ],
+  "of": [
+    "PAT002",
+    "PAT004",
+    "PAT009",
+    "PAT010"
+  ],
+  "generating": [
+    "PAT002"
+  ],
+  "electrical": [
+    "PAT002"
+  ],
+  "from": [
+    "PAT002",
+    "PAT009",
+    "PAT011"
+  ],
+  "both": [
+    "PAT002"
+  ],
+  "incident": [
+    "PAT002"
+  ],
+  "front": [
+    "PAT002"
+  ],
+  "light": [
+    "PAT002",
+    "PAT005"
+  ],
+  "albedo": [
+    "PAT002"
+  ],
+  "reflected": [
+    "PAT002"
+  ],
+  "ground": [
+    "PAT002"
+  ],
+  "surface": [
+    "PAT002"
+  ],
+  "conversion": [
+    "PAT002"
+  ],
+  "efficiency": [
+    "PAT002"
+  ],
+  "exceeding": [
+    "PAT002",
+    "PAT005",
+    "PAT010"
+  ],
+  "24.5": [
+    "PAT002"
+  ],
+  "deep": [
+    "PAT003"
+  ],
+  "neural": [
+    "PAT003"
+  ],
+  "network": [
+    "PAT003"
+  ],
+  "accelerator": [
+    "PAT003"
+  ],
+  "architecture": [
+    "PAT003",
+    "PAT007",
+    "PAT015"
+  ],
+  "low-power": [
+    "PAT003"
+  ],
+  "systolic": [
+    "PAT003"
+  ],
+  "array": [
+    "PAT003",
+    "PAT004"
+  ],
+  "hardware": [
+    "PAT003"
+  ],
+  "optimized": [
+    "PAT003"
+  ],
+  "convolutional": [
+    "PAT003"
+  ],
+  "transformer": [
+    "PAT003"
+  ],
+  "tensor": [
+    "PAT003"
+  ],
+  "operations": [
+    "PAT003",
+    "PAT015"
+  ],
+  "utilizing": [
+    "PAT003",
+    "PAT006",
+    "PAT013",
+    "PAT015"
+  ],
+  "sparse": [
+    "PAT003"
+  ],
+  "matrix": [
+    "PAT003"
+  ],
+  "zero-skipping": [
+    "PAT003"
+  ],
+  "logic": [
+    "PAT003"
+  ],
+  "integrated": [
+    "PAT003",
+    "PAT010"
+  ],
+  "circuit": [
+    "PAT003"
+  ],
+  "designed": [
+    "PAT003"
+  ],
+  "perform": [
+    "PAT003"
+  ],
+  "low-precision": [
+    "PAT003"
+  ],
+  "8-bit": [
+    "PAT003"
+  ],
+  "integer": [
+    "PAT003"
+  ],
+  "multiplications": [
+    "PAT003"
+  ],
+  "dynamic": [
+    "PAT003"
+  ],
+  "power-gating": [
+    "PAT003"
+  ],
+  "edge": [
+    "PAT003"
+  ],
+  "ai": [
+    "PAT003"
+  ],
+  "processing": [
+    "PAT003",
+    "PAT015"
+  ],
+  "natural": [
+    "PAT003"
+  ],
+  "language": [
+    "PAT003"
+  ],
+  "inference": [
+    "PAT003"
+  ],
+  "workloads": [
+    "PAT003"
+  ],
+  "continuous": [
+    "PAT004",
+    "PAT008"
+  ],
+  "glucose": [
+    "PAT004"
+  ],
+  "monitoring": [
+    "PAT004"
+  ],
+  "wearable": [
+    "PAT004"
+  ],
+  "sensor": [
+    "PAT004"
+  ],
+  "micro-needle": [
+    "PAT004"
+  ],
+  "minimally": [
+    "PAT004"
+  ],
+  "invasive": [
+    "PAT004"
+  ],
+  "biosensor": [
+    "PAT004"
+  ],
+  "biocompatible": [
+    "PAT004"
+  ],
+  "micro-needles": [
+    "PAT004"
+  ],
+  "coated": [
+    "PAT004"
+  ],
+  "oxidase": [
+    "PAT004"
+  ],
+  "enzyme": [
+    "PAT004"
+  ],
+  "interstitial": [
+    "PAT004"
+  ],
+  "fluid": [
+    "PAT004"
+  ],
+  "describes": [
+    "PAT004"
+  ],
+  "epidermal": [
+    "PAT004"
+  ],
+  "patch": [
+    "PAT004"
+  ],
+  "configured": [
+    "PAT004"
+  ],
+  "communicate": [
+    "PAT004"
+  ],
+  "wirelessly": [
+    "PAT004"
+  ],
+  "via": [
+    "PAT004"
+  ],
+  "bluetooth": [
+    "PAT004"
+  ],
+  "low": [
+    "PAT004",
+    "PAT005",
+    "PAT008",
+    "PAT010"
+  ],
+  "smartphone": [
+    "PAT004"
+  ],
+  "application": [
+    "PAT004"
+  ],
+  "featuring": [
+    "PAT004"
+  ],
+  "automatic": [
+    "PAT004"
+  ],
+  "calibration": [
+    "PAT004"
+  ],
+  "14-day": [
+    "PAT004"
+  ],
+  "wear": [
+    "PAT004"
+  ],
+  "life": [
+    "PAT004",
+    "PAT011"
+  ],
+  "quantum": [
+    "PAT005",
+    "PAT008",
+    "PAT015"
+  ],
+  "dot": [
+    "PAT005"
+  ],
+  "emitting": [
+    "PAT005"
+  ],
+  "diode": [
+    "PAT005",
+    "PAT010"
+  ],
+  "inorganic": [
+    "PAT005"
+  ],
+  "charge": [
+    "PAT005",
+    "PAT010"
+  ],
+  "transport": [
+    "PAT005"
+  ],
+  "electroluminescent": [
+    "PAT005"
+  ],
+  "device": [
+    "PAT005",
+    "PAT009",
+    "PAT015"
+  ],
+  "colloidal": [
+    "PAT005"
+  ],
+  "emissive": [
+    "PAT005"
+  ],
+  "disposed": [
+    "PAT005"
+  ],
+  "between": [
+    "PAT005"
+  ],
+  "metal-oxide": [
+    "PAT005"
+  ],
+  "electron": [
+    "PAT005"
+  ],
+  "polymer": [
+    "PAT005",
+    "PAT014"
+  ],
+  "hole": [
+    "PAT005"
+  ],
+  "display": [
+    "PAT005"
+  ],
+  "lighting": [
+    "PAT005"
+  ],
+  "exhibiting": [
+    "PAT005"
+  ],
+  "color": [
+    "PAT005"
+  ],
+  "purity": [
+    "PAT005"
+  ],
+  "narrow": [
+    "PAT005"
+  ],
+  "emission": [
+    "PAT005"
+  ],
+  "full-width": [
+    "PAT005"
+  ],
+  "at": [
+    "PAT005"
+  ],
+  "half-maximum": [
+    "PAT005"
+  ],
+  "turn-on": [
+    "PAT005"
+  ],
+  "voltage": [
+    "PAT005"
+  ],
+  "operational": [
+    "PAT005"
+  ],
+  "lifetime": [
+    "PAT005"
+  ],
+  "10000": [
+    "PAT005"
+  ],
+  "hours": [
+    "PAT005"
+  ],
+  "autonomous": [
+    "PAT006"
+  ],
+  "vehicle": [
+    "PAT006"
+  ],
+  "lidar": [
+    "PAT006",
+    "PAT011"
+  ],
+  "sensing": [
+    "PAT006"
+  ],
+  "system": [
+    "PAT006",
+    "PAT008",
+    "PAT011",
+    "PAT013"
+  ],
+  "adaptive": [
+    "PAT006"
+  ],
+  "point-cloud": [
+    "PAT006"
+  ],
+  "filtering": [
+    "PAT006"
+  ],
+  "apparatus": [
+    "PAT006",
+    "PAT008",
+    "PAT013"
+  ],
+  "vehicles": [
+    "PAT006"
+  ],
+  "frequency-modulated": [
+    "PAT006"
+  ],
+  "continuous-wave": [
+    "PAT006"
+  ],
+  "fmcw": [
+    "PAT006"
+  ],
+  "laser": [
+    "PAT006"
+  ],
+  "emitters": [
+    "PAT006"
+  ],
+  "real-time": [
+    "PAT006"
+  ],
+  "noise": [
+    "PAT006"
+  ],
+  "processes": [
+    "PAT006"
+  ],
+  "3d": [
+    "PAT006"
+  ],
+  "point": [
+    "PAT006"
+  ],
+  "cloud": [
+    "PAT006"
+  ],
+  "data": [
+    "PAT006"
+  ],
+  "streams": [
+    "PAT006"
+  ],
+  "in": [
+    "PAT006",
+    "PAT010",
+    "PAT013",
+    "PAT014"
+  ],
+  "real": [
+    "PAT006"
+  ],
+  "time": [
+    "PAT006"
+  ],
+  "classify": [
+    "PAT006"
+  ],
+  "obstacles": [
+    "PAT006"
+  ],
+  "mitigate": [
+    "PAT006"
+  ],
+  "retro-reflector": [
+    "PAT006"
+  ],
+  "blooming": [
+    "PAT006"
+  ],
+  "inclement": [
+    "PAT006"
+  ],
+  "weather": [
+    "PAT006"
+  ],
+  "conditions": [
+    "PAT006",
+    "PAT011"
+  ],
+  "such": [
+    "PAT006"
+  ],
+  "as": [
+    "PAT006"
+  ],
+  "fog": [
+    "PAT006"
+  ],
+  "heavy": [
+    "PAT006"
+  ],
+  "rain": [
+    "PAT006"
+  ],
+  "blowing": [
+    "PAT006"
+  ],
+  "snow": [
+    "PAT006"
+  ],
+  "distributed": [
+    "PAT007"
+  ],
+  "ledger": [
+    "PAT007"
+  ],
+  "protocol": [
+    "PAT007"
+  ],
+  "secure": [
+    "PAT007"
+  ],
+  "peer-to-peer": [
+    "PAT007"
+  ],
+  "trading": [
+    "PAT007"
+  ],
+  "decentralized": [
+    "PAT007"
+  ],
+  "consensus": [
+    "PAT007"
+  ],
+  "cryptographic": [
+    "PAT007"
+  ],
+  "proof": [
+    "PAT007"
+  ],
+  "mechanism": [
+    "PAT007"
+  ],
+  "automated": [
+    "PAT007",
+    "PAT009"
+  ],
+  "microgrid": [
+    "PAT007"
+  ],
+  "settlement": [
+    "PAT007"
+  ],
+  "renewable": [
+    "PAT007"
+  ],
+  "credit": [
+    "PAT007"
+  ],
+  "tracking": [
+    "PAT007"
+  ],
+  "is": [
+    "PAT007",
+    "PAT010",
+    "PAT015"
+  ],
+  "management": [
+    "PAT007"
+  ],
+  "wherein": [
+    "PAT007"
+  ],
+  "residential": [
+    "PAT007"
+  ],
+  "producers": [
+    "PAT007"
+  ],
+  "trade": [
+    "PAT007"
+  ],
+  "surplus": [
+    "PAT007"
+  ],
+  "local": [
+    "PAT007",
+    "PAT015"
+  ],
+  "consumers": [
+    "PAT007"
+  ],
+  "using": [
+    "PAT007",
+    "PAT011",
+    "PAT013"
+  ],
+  "time-stamped": [
+    "PAT007"
+  ],
+  "zero-knowledge": [
+    "PAT007"
+  ],
+  "transactions": [
+    "PAT007"
+  ],
+  "on": [
+    "PAT007",
+    "PAT010",
+    "PAT015"
+  ],
+  "immutable": [
+    "PAT007"
+  ],
+  "high-efficiency": [
+    "PAT008"
+  ],
+  "cryogenic": [
+    "PAT008"
+  ],
+  "cooling": [
+    "PAT008"
+  ],
+  "superconducting": [
+    "PAT008"
+  ],
+  "magnetic": [
+    "PAT008",
+    "PAT009"
+  ],
+  "coils": [
+    "PAT008"
+  ],
+  "closed-loop": [
+    "PAT008"
+  ],
+  "pulse": [
+    "PAT008"
+  ],
+  "tube": [
+    "PAT008"
+  ],
+  "cryocooler": [
+    "PAT008"
+  ],
+  "maintaining": [
+    "PAT008"
+  ],
+  "temperatures": [
+    "PAT008"
+  ],
+  "below": [
+    "PAT008"
+  ],
+  "4": [
+    "PAT008"
+  ],
+  "kelvin": [
+    "PAT008"
+  ],
+  "resonance": [
+    "PAT008"
+  ],
+  "imaging": [
+    "PAT008",
+    "PAT012"
+  ],
+  "computing": [
+    "PAT008",
+    "PAT015"
+  ],
+  "multi-stage": [
+    "PAT008"
+  ],
+  "cryostat": [
+    "PAT008"
+  ],
+  "vibration-isolated": [
+    "PAT008"
+  ],
+  "links": [
+    "PAT008"
+  ],
+  "helium": [
+    "PAT008"
+  ],
+  "gas": [
+    "PAT008",
+    "PAT013"
+  ],
+  "circulation": [
+    "PAT008"
+  ],
+  "providing": [
+    "PAT008"
+  ],
+  "power": [
+    "PAT008",
+    "PAT010"
+  ],
+  "consumption": [
+    "PAT008",
+    "PAT014"
+  ],
+  "microfluidic": [
+    "PAT009"
+  ],
+  "chip": [
+    "PAT009"
+  ],
+  "nucleic": [
+    "PAT009"
+  ],
+  "acid": [
+    "PAT009"
+  ],
+  "extraction": [
+    "PAT009"
+  ],
+  "detection": [
+    "PAT009"
+  ],
+  "lab-on-a-chip": [
+    "PAT009"
+  ],
+  "diagnostic": [
+    "PAT009"
+  ],
+  "platform": [
+    "PAT009"
+  ],
+  "integrating": [
+    "PAT009"
+  ],
+  "bead": [
+    "PAT009"
+  ],
+  "lysis": [
+    "PAT009"
+  ],
+  "pcr": [
+    "PAT009"
+  ],
+  "amplification": [
+    "PAT009"
+  ],
+  "chambers": [
+    "PAT009"
+  ],
+  "fluorescent": [
+    "PAT009"
+  ],
+  "optical": [
+    "PAT009",
+    "PAT012"
+  ],
+  "sensors": [
+    "PAT009",
+    "PAT011"
+  ],
+  "point-of-care": [
+    "PAT009"
+  ],
+  "rapid": [
+    "PAT009"
+  ],
+  "molecular": [
+    "PAT009"
+  ],
+  "diagnosis": [
+    "PAT009"
+  ],
+  "viral": [
+    "PAT009"
+  ],
+  "bacterial": [
+    "PAT009"
+  ],
+  "pathogens": [
+    "PAT009"
+  ],
+  "within": [
+    "PAT009"
+  ],
+  "30": [
+    "PAT009"
+  ],
+  "minutes": [
+    "PAT009"
+  ],
+  "unpurified": [
+    "PAT009"
+  ],
+  "clinical": [
+    "PAT009"
+  ],
+  "liquid": [
+    "PAT009"
+  ],
+  "samples": [
+    "PAT009"
+  ],
+  "gallium": [
+    "PAT010"
+  ],
+  "nitride": [
+    "PAT010"
+  ],
+  "semiconductor": [
+    "PAT010"
+  ],
+  "switch": [
+    "PAT010"
+  ],
+  "gate": [
+    "PAT010"
+  ],
+  "high-electron-mobility": [
+    "PAT010"
+  ],
+  "transistor": [
+    "PAT010"
+  ],
+  "hemt": [
+    "PAT010"
+  ],
+  "based": [
+    "PAT010"
+  ],
+  "gan-on-silicon": [
+    "PAT010"
+  ],
+  "protection": [
+    "PAT010",
+    "PAT015"
+  ],
+  "on-resistance": [
+    "PAT010"
+  ],
+  "wide": [
+    "PAT010"
+  ],
+  "bandgap": [
+    "PAT010"
+  ],
+  "switching": [
+    "PAT010"
+  ],
+  "frequencies": [
+    "PAT010"
+  ],
+  "1": [
+    "PAT010"
+  ],
+  "mhz": [
+    "PAT010"
+  ],
+  "supply": [
+    "PAT010"
+  ],
+  "inverter": [
+    "PAT010"
+  ],
+  "circuits": [
+    "PAT010"
+  ],
+  "minimal": [
+    "PAT010"
+  ],
+  "losses": [
+    "PAT010"
+  ],
+  "superior": [
+    "PAT010"
+  ],
+  "dissipation": [
+    "PAT010"
+  ],
+  "hybrid": [
+    "PAT011"
+  ],
+  "wind": [
+    "PAT011"
+  ],
+  "turbine": [
+    "PAT011"
+  ],
+  "pitch": [
+    "PAT011"
+  ],
+  "control": [
+    "PAT011"
+  ],
+  "model": [
+    "PAT011"
+  ],
+  "predictive": [
+    "PAT011"
+  ],
+  "angle": [
+    "PAT011"
+  ],
+  "actuator": [
+    "PAT011"
+  ],
+  "multi-megawatt": [
+    "PAT011"
+  ],
+  "offshore": [
+    "PAT011"
+  ],
+  "turbines": [
+    "PAT011"
+  ],
+  "that": [
+    "PAT011",
+    "PAT013"
+  ],
+  "mitigates": [
+    "PAT011"
+  ],
+  "asymmetric": [
+    "PAT011"
+  ],
+  "aerodynamic": [
+    "PAT011"
+  ],
+  "loads": [
+    "PAT011"
+  ],
+  "turbulent": [
+    "PAT011"
+  ],
+  "calculates": [
+    "PAT011"
+  ],
+  "optimal": [
+    "PAT011"
+  ],
+  "blade": [
+    "PAT011"
+  ],
+  "angles": [
+    "PAT011"
+  ],
+  "preview": [
+    "PAT011"
+  ],
+  "speed": [
+    "PAT011"
+  ],
+  "measurements": [
+    "PAT011"
+  ],
+  "nacelle-mounted": [
+    "PAT011"
+  ],
+  "anemometers": [
+    "PAT011"
+  ],
+  "extend": [
+    "PAT011"
+  ],
+  "fatigue": [
+    "PAT011"
+  ],
+  "coherence": [
+    "PAT012"
+  ],
+  "tomography": [
+    "PAT012"
+  ],
+  "probe": [
+    "PAT012"
+  ],
+  "cardiovascular": [
+    "PAT012"
+  ],
+  "diagnostics": [
+    "PAT012"
+  ],
+  "miniaturized": [
+    "PAT012"
+  ],
+  "rotational": [
+    "PAT012"
+  ],
+  "intravascular": [
+    "PAT012"
+  ],
+  "catheter": [
+    "PAT012"
+  ],
+  "equipped": [
+    "PAT012"
+  ],
+  "gradient-index": [
+    "PAT012"
+  ],
+  "lens": [
+    "PAT012"
+  ],
+  "micromotor": [
+    "PAT012"
+  ],
+  "high-resolution": [
+    "PAT012"
+  ],
+  "cross-sectional": [
+    "PAT012"
+  ],
+  "arterial": [
+    "PAT012"
+  ],
+  "scanning": [
+    "PAT012"
+  ],
+  "acquires": [
+    "PAT012"
+  ],
+  "backscattering": [
+    "PAT012"
+  ],
+  "profiles": [
+    "PAT012"
+  ],
+  "detect": [
+    "PAT012"
+  ],
+  "coronary": [
+    "PAT012"
+  ],
+  "atherosclerotic": [
+    "PAT012"
+  ],
+  "plaque": [
+    "PAT012"
+  ],
+  "morphology": [
+    "PAT012"
+  ],
+  "fibrous": [
+    "PAT012"
+  ],
+  "cap": [
+    "PAT012"
+  ],
+  "thickness": [
+    "PAT012"
+  ],
+  "stent": [
+    "PAT012"
+  ],
+  "apposition": [
+    "PAT012"
+  ],
+  "micron-scale": [
+    "PAT012"
+  ],
+  "axial": [
+    "PAT012"
+  ],
+  "resolution": [
+    "PAT012"
+  ],
+  "carbon": [
+    "PAT013"
+  ],
+  "capture": [
+    "PAT013"
+  ],
+  "mineralization": [
+    "PAT013"
+  ],
+  "reactor": [
+    "PAT013"
+  ],
+  "alkaline": [
+    "PAT013"
+  ],
+  "industrial": [
+    "PAT013"
+  ],
+  "residues": [
+    "PAT013"
+  ],
+  "ex-situ": [
+    "PAT013"
+  ],
+  "carbonation": [
+    "PAT013"
+  ],
+  "permanently": [
+    "PAT013"
+  ],
+  "sequesters": [
+    "PAT013"
+  ],
+  "dioxide": [
+    "PAT013"
+  ],
+  "into": [
+    "PAT013"
+  ],
+  "stable": [
+    "PAT013"
+  ],
+  "calcium": [
+    "PAT013"
+  ],
+  "carbonate": [
+    "PAT013"
+  ],
+  "mineral": [
+    "PAT013"
+  ],
+  "aggregates": [
+    "PAT013"
+  ],
+  "recycled": [
+    "PAT013"
+  ],
+  "slag": [
+    "PAT013"
+  ],
+  "utilizes": [
+    "PAT013"
+  ],
+  "accelerated": [
+    "PAT013"
+  ],
+  "dissolution": [
+    "PAT013"
+  ],
+  "chemistry": [
+    "PAT013"
+  ],
+  "pressurized": [
+    "PAT013"
+  ],
+  "slurry": [
+    "PAT013"
+  ],
+  "bubble": [
+    "PAT013"
+  ],
+  "column": [
+    "PAT013"
+  ],
+  "convert": [
+    "PAT013"
+  ],
+  "gaseous": [
+    "PAT013"
+  ],
+  "flue": [
+    "PAT013"
+  ],
+  "emissions": [
+    "PAT013"
+  ],
+  "construction-grade": [
+    "PAT013"
+  ],
+  "precipitated": [
+    "PAT013"
+  ],
+  "graphene-enhanced": [
+    "PAT014"
+  ],
+  "membrane": [
+    "PAT014"
+  ],
+  "seawater": [
+    "PAT014"
+  ],
+  "desalination": [
+    "PAT014"
+  ],
+  "reverse": [
+    "PAT014"
+  ],
+  "osmosis": [
+    "PAT014"
+  ],
+  "filtration": [
+    "PAT014"
+  ],
+  "incorporating": [
+    "PAT014"
+  ],
+  "single-layer": [
+    "PAT014"
+  ],
+  "nanoporous": [
+    "PAT014"
+  ],
+  "graphene": [
+    "PAT014"
+  ],
+  "sheets": [
+    "PAT014"
+  ],
+  "ultra-high": [
+    "PAT014"
+  ],
+  "water": [
+    "PAT014"
+  ],
+  "flux": [
+    "PAT014"
+  ],
+  "complete": [
+    "PAT014"
+  ],
+  "sodium": [
+    "PAT014"
+  ],
+  "chloride": [
+    "PAT014"
+  ],
+  "rejection": [
+    "PAT014"
+  ],
+  "polyamide": [
+    "PAT014"
+  ],
+  "thin-film": [
+    "PAT014"
+  ],
+  "exhibits": [
+    "PAT014"
+  ],
+  "biofouling": [
+    "PAT014"
+  ],
+  "resistance": [
+    "PAT014"
+  ],
+  "chlorine": [
+    "PAT014"
+  ],
+  "tolerance": [
+    "PAT014"
+  ],
+  "reducing": [
+    "PAT014"
+  ],
+  "specific": [
+    "PAT014"
+  ],
+  "plants": [
+    "PAT014"
+  ],
+  "by": [
+    "PAT014"
+  ],
+  "up": [
+    "PAT014"
+  ],
+  "25": [
+    "PAT014"
+  ],
+  "fault-tolerant": [
+    "PAT015"
+  ],
+  "processor": [
+    "PAT015"
+  ],
+  "topological": [
+    "PAT015"
+  ],
+  "qubits": [
+    "PAT015"
+  ],
+  "unit": [
+    "PAT015"
+  ],
+  "employing": [
+    "PAT015"
+  ],
+  "majorana": [
+    "PAT015"
+  ],
+  "zero-mode": [
+    "PAT015"
+  ],
+  "nanowires": [
+    "PAT015"
+  ],
+  "superconductor": [
+    "PAT015"
+  ],
+  "substrate": [
+    "PAT015"
+  ],
+  "execute": [
+    "PAT015"
+  ],
+  "non-abelian": [
+    "PAT015"
+  ],
+  "braiding": [
+    "PAT015"
+  ],
+  "scalable": [
+    "PAT015"
+  ],
+  "hardware-level": [
+    "PAT015"
+  ],
+  "against": [
+    "PAT015"
+  ],
+  "electromagnetic": [
+    "PAT015"
+  ],
+  "decoherence": [
+    "PAT015"
+  ],
+  "errors": [
+    "PAT015"
+  ]
+}
